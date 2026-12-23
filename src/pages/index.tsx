@@ -61,6 +61,10 @@ export default function Home(): ReactNode {
           </Heading>
           <ul className={styles.interestsList}>
             <li>
+              <strong>Co-founder of KnitKnot (2026)</strong>{" "}
+              — built AI-powered sales and marketing tools for B2B companies.
+            </li>
+            <li>
               <strong>
                 First AI Engineer at <a href="https://drata.com">Drata</a>
               </strong>{" "}
