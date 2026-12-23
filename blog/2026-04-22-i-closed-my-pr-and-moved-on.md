@@ -1,6 +1,7 @@
 ---
 title: "I Closed My PR and Moved On"
 authors: [kvnkho]
+draft: true
 tags: [ai, open-source, engineering]
 slug: i-closed-my-pr-and-moved-on
 image: /img/blog/open-source-is-dying-thumbnail.png

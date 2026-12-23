@@ -1,6 +1,7 @@
 ---
 title: "The UI Was the Wrong Shape"
 authors: [kvnkho]
+draft: true
 tags: [ai, productivity, product]
 slug: the-ui-was-the-wrong-shape
 

@@ -89,6 +89,21 @@
   margin-bottom: 0.25rem;
 }
 
+.booksList {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.booksList li {
+  margin-bottom: 0.65rem;
+}
+
+.booksList span {
+  display: block;
+  color: var(--ifm-color-emphasis-600);
+  font-size: 0.85rem;
+}
+
 .friendSection {
   display: flex;
   align-items: center;
@@ -155,15 +170,6 @@
 
 .contactDot {
   color: var(--ifm-color-emphasis-500);
-}
-
-.heroImage {
-  display: block;
-  max-width: 100%;
-  width: 100%;
-  height: auto;
-  margin: 0 auto 1.25rem;
-  border-radius: 6px;
 }
 
 /* Die-cut sticker treatment: white outline + soft drop shadow + hand-placed tilt */

@@ -4,7 +4,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
   title: 'Kevin Kho',
-  tagline: 'Founder of KnitKnot.ai. Building AI-native revenue enablement.',
+  tagline: 'Staff Data Scientist at Engine. Previously first AI engineer at Drata.',
   favicon: 'img/favicon.svg',
 
   future: {
@@ -60,18 +60,17 @@ const config: Config = {
         name: 'Kevin Kho',
         url: 'https://kevinkho.com',
         image: 'https://github.com/kvnkho.png',
-        jobTitle: 'Founder',
-        description: 'Founder of KnitKnot.ai. 10 years of experience building data infrastructure and AI systems.',
+        jobTitle: 'Staff Data Scientist',
+        description: 'Staff Data Scientist at Engine, previously first AI engineer at Drata. Ten years of experience across data, ML, and AI.',
         worksFor: {
           '@type': 'Organization',
-          name: 'KnitKnot.ai',
-          url: 'https://knitknot.ai',
+          name: 'Engine',
+          url: 'https://engine.com',
         },
         sameAs: [
           'https://github.com/kvnkho',
           'https://linkedin.com/in/kvnkho',
           'https://twitter.com/kvnkho',
-          'https://knitknot.ai',
         ],
         knowsAbout: [
           'Artificial Intelligence',
@@ -128,11 +127,6 @@ const config: Config = {
         {to: '/intro', label: 'Projects', position: 'left'},
         {to: '/talks/intro', label: 'Talks', position: 'left'},
         {to: '/experience', label: 'Experience', position: 'left'},
-        {
-          href: 'https://kevinkho.com/articles/rss.xml',
-          label: 'RSS',
-          position: 'right',
-        },
         {
           href: 'https://github.com/kvnkho',
           label: 'GitHub',
