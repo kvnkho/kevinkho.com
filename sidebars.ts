@@ -37,6 +37,7 @@ const sidebars: SidebarsConfig = {
         'talks/tutorials',
       ],
     },
+    'books',
     'experience',
   ],
 };
