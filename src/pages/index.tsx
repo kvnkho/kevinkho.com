@@ -85,28 +85,6 @@ export default function Home(): ReactNode {
           </ul>
 
           <Heading as="h2" className={styles.sectionTitle}>
-            Books I Reviewed
-          </Heading>
-          <ul className={styles.booksList}>
-            <li>
-              <a href="https://www.manning.com/books/llm-evaluation-and-alignment-the-foundational-ideas">LLM Evaluation and Alignment, The Foundational Ideas</a>
-              <span>Han Lee · Manning · Technical editor (early access)</span>
-            </li>
-            <li>
-              <a href="https://www.oreilly.com/library/view/apache-iceberg-the/9781098148614/">Apache Iceberg: The Definitive Guide</a>
-              <span>Tomer Shiran, Jason Hughes, and Alex Merced · O'Reilly · Technical reviewer</span>
-            </li>
-            <li>
-              <a href="https://www.oreilly.com/library/view/scaling-python-with/9781098119867/">Scaling Python with Dask</a>
-              <span>Holden Karau and Mika Kimmins · O'Reilly · Technical reviewer</span>
-            </li>
-            <li>
-              <a href="https://khuyentran1401.github.io/reproducible-data-science/">Build a Reproducible and Maintainable Data Science Project</a>
-              <span>Khuyen Tran · Technical feedback</span>
-            </li>
-          </ul>
-
-          <Heading as="h2" className={styles.sectionTitle}>
             Speaking &amp; Teaching
           </Heading>
           <p>
