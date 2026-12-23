@@ -9,6 +9,14 @@ title: Experience
 
 ## Work
 
+### November 2026 - Present
+**Staff Data Scientist** @ [Engine](https://engine.com)
+
+### Present (part-time)
+**AI platform work** @ [Finosu](https://www.finosu.com)
+
+AI-powered loan servicing, borrower engagement, and payments.
+
 ### March 2024 - February 2026
 **Senior AI Engineer 2** @ [Drata](https://drata.com)
 

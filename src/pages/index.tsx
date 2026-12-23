@@ -11,7 +11,7 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title="Home"
-      description="Kevin Kho - Founder of KnitKnot.ai. Building AI Presence Management."
+      description="Kevin Kho, Staff Data Scientist at Engine and previously the first AI engineer at Drata."
     >
       <main className={styles.container}>
         <Heading as="h1" className={styles.name}>
@@ -22,15 +22,15 @@ export default function Home(): ReactNode {
         <div className={styles.bio}>
           <div className={styles.introRow}>
             <p>
-              Ten years across the whole data stack: data science, data
-              engineering, ML engineering, and now AI. I usually end up on the
-              platform side, working on reliability, traces, and evaluations,
-              getting models to hold up in production. You may know me from open
-              source. I co-authored{" "}
-              <a href="https://github.com/fugue-project/fugue">Fugue</a> and did
-              dev rel work at{" "}
-              <a href="https://github.com/PrefectHQ/prefect">Prefect</a>. Now I'm
-              building <a href="https://knitknot.ai">KnitKnot</a>.
+              I'm a Staff Data Scientist at <a href="https://engine.com">Engine</a>.
+              Previously, I was the first AI engineer at{" "}
+              <a href="https://drata.com">Drata</a>, joining through the
+              Harmonize acquisition. I have ten years of experience across data
+              science, data engineering, ML engineering, and AI, with a focus on
+              building reliable production systems. I co-authored{" "}
+              <a href="https://github.com/fugue-project/fugue">Fugue</a> and
+              worked in open-source developer relations at{" "}
+              <a href="https://github.com/PrefectHQ/prefect">Prefect</a>.
             </p>
             <img
               src="/img/nanami.png"
@@ -45,27 +45,16 @@ export default function Home(): ReactNode {
             </Heading>
             <ul className={styles.nowList}>
               <li>
-                <a href="https://knitknot.ai">KnitKnot</a> — AI Presence
-                Management. We show companies how AI models describe them to
-                buyers, and help fix it.
+                <a href="https://engine.com">Engine</a> — Staff Data Scientist.
               </li>
               <li>
-<a href="https://www.finosu.com">Finosu</a> — contracting on their
+                <a href="https://www.finosu.com">Finosu</a> — part-time work on their
                 AI-powered loan servicing platform: borrower engagement and
                 payments in one system.
               </li>
             </ul>
-            <span className={styles.nowUpdated}>Updated Jun 2026</span>
+            <span className={styles.nowUpdated}>Updated Dec 2026</span>
           </aside>
-
-          <Heading as="h2" className={styles.sectionTitle}>
-            Current Vibe
-          </Heading>
-          <img
-            src="/img/what-will-you-become.png"
-            alt="But what will you become tomorrow?"
-            className={styles.heroImage}
-          />
 
           <Heading as="h2" className={styles.sectionTitle}>
             Recent Work
@@ -88,6 +77,28 @@ export default function Home(): ReactNode {
               <a href="https://github.com/fugue-project/fugue/">Fugue</a>, a
               unified interface for distributed computing across Spark, Dask, and
               Ray.
+            </li>
+          </ul>
+
+          <Heading as="h2" className={styles.sectionTitle}>
+            Books I Reviewed
+          </Heading>
+          <ul className={styles.booksList}>
+            <li>
+              <a href="https://www.manning.com/books/llm-evaluation-and-alignment-the-foundational-ideas">LLM Evaluation and Alignment, The Foundational Ideas</a>
+              <span>Han Lee · Manning · Technical editor (early access)</span>
+            </li>
+            <li>
+              <a href="https://www.oreilly.com/library/view/apache-iceberg-the/9781098148614/">Apache Iceberg: The Definitive Guide</a>
+              <span>Tomer Shiran, Jason Hughes, and Alex Merced · O'Reilly · Technical reviewer</span>
+            </li>
+            <li>
+              <a href="https://www.oreilly.com/library/view/scaling-python-with/9781098119867/">Scaling Python with Dask</a>
+              <span>Holden Karau and Mika Kimmins · O'Reilly · Technical reviewer</span>
+            </li>
+            <li>
+              <a href="https://khuyentran1401.github.io/reproducible-data-science/">Build a Reproducible and Maintainable Data Science Project</a>
+              <span>Khuyen Tran · Technical feedback</span>
             </li>
           </ul>
 
