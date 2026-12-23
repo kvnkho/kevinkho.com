@@ -126,6 +126,7 @@ const config: Config = {
         {to: '/blog', label: 'Blog', position: 'left'},
         {to: '/intro', label: 'Projects', position: 'left'},
         {to: '/talks/intro', label: 'Talks', position: 'left'},
+        {to: '/books', label: 'Books', position: 'left'},
         {to: '/experience', label: 'Experience', position: 'left'},
         {
           href: 'https://github.com/kvnkho',
